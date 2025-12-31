@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shopping Agent by Netcore - Autonomous AI that optimizes product discovery, recommendations, and purchase decisions to maximize commerce revenue.">
+  <meta name="keywords" content="Shopping Agent, Product Recommendations, Commerce AI, Ecommerce Personalization, Autonomous Shopping">
+  <title>Shopping Agent | Netcore Agentic Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-logo">
+        <span>Netcore</span>
+        <span style="color: var(--primary-main);">Agentic Marketing</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="navbar-toggle-icon"></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li class="navbar-item">
+          <a href="../index.html" class="navbar-link">Home</a>
+        </li>
+        <li class="navbar-item">
+          <a href="../agentic-marketing.html" class="navbar-link">Agentic Marketing</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#" class="navbar-link">AI Agents</a>
+          <ul class="navbar-dropdown">
+            <li class="navbar-dropdown-item">
+              <a href="shopping-agent.html" class="navbar-dropdown-link">Shopping Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="content-agent.html" class="navbar-dropdown-link">Content Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="segment-agent.html" class="navbar-dropdown-link">Segment Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="insights-agent.html" class="navbar-dropdown-link">Insights Agent</a>
+            </li>
+          </ul>
+        </li>
+        <li class="navbar-item">
+          <a href="../blog/index.html" class="navbar-link">Blog</a>
+        </li>
+        <li class="navbar-item">
+          <a href="request-demo.html" class="btn btn-primary btn-small">Request Demo</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div data-animate="fade">
+        <div style="display: inline-block; background: rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 20px; margin-bottom: 16px;">
+          <span style="font-size: 32px;">🛍️</span>
+          <span style="margin-left: 8px; font-weight: 600; color: var(--primary-light);">AI AGENT</span>
+        </div>
+        <h1 class="hero-title">Shopping Agent</h1>
+        <p class="hero-subtitle">
+          Autonomous commerce intelligence that personalizes product discovery, recommendations,
+          and purchase decisions to maximize revenue and customer lifetime value.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section class="section">
+    <div class="container container-narrow">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">The Challenge: Product Discovery Breaks at Scale</h2>
+      </div>
+
+      <div data-animate="slide-up" data-delay="100">
+        <p style="font-size: 1.125rem; line-height: 1.75; margin-bottom: var(--spacing-3);">
+          Ecommerce and retail brands face a fundamental problem: <strong>as catalog size grows,
+          product discovery becomes exponentially harder</strong>. Traditional approaches fail to
+          connect customers with the right products at the right time.
+        </p>
+
+        <div class="card mt-4" style="background-color: var(--background-paper);">
+          <h3 class="mb-3">What Doesn't Work</h3>
+          <ul style="line-height: 1.75; color: var(--text-secondary);">
+            <li style="margin-bottom: 12px;">
+              <strong>Static recommendation rules:</strong> "Customers who bought X also bought Y" becomes
+              irrelevant when customer intent changes hourly
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Manual merchandising:</strong> Product teams can't hand-curate experiences for
+              millions of unique customer journeys
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Segment-based offers:</strong> "VIP customers get 20% off" ignores individual
+              purchase history, browsing context, and price sensitivity
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Batch processing:</strong> Last night's cart abandonment email arrives after the
+              customer already purchased elsewhere
+            </li>
+          </ul>
+        </div>
+
+        <p style="font-size: 1.125rem; line-height: 1.75; margin-top: var(--spacing-4);">
+          The result? Lower conversion rates, missed cross-sell opportunities, excessive discounting,
+          and revenue left on the table.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">How Shopping Agent Works Autonomously</h2>
+        <p data-animate="slide-up" data-delay="100" style="max-width: 800px; margin: 0 auto; font-size: 1.125rem;">
+          Shopping Agent operates through a continuous loop—observing customer behavior, deciding optimal
+          product recommendations, executing personalized experiences, and learning from outcomes.
+        </p>
+      </div>
+
+      <div class="grid grid-2" style="margin-top: 60px;">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Observe</div>
+          </div>
+          <h3 class="card-title">Real-Time Signal Collection</h3>
+          <p class="card-description">
+            The agent continuously monitors browsing behavior, search queries, product views, cart additions,
+            wishlists, purchase history, email engagement, and external signals like inventory levels
+            and seasonal trends. Every interaction updates the customer's intent profile.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Decide</div>
+          </div>
+          <h3 class="card-title">Predictive Product Matching</h3>
+          <p class="card-description">
+            Using real-time signals and historical performance data, the agent predicts which products,
+            bundles, or offers will maximize conversion probability and revenue. Decisions factor in
+            price sensitivity, category affinity, inventory constraints, and margin optimization.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Execute</div>
+          </div>
+          <h3 class="card-title">Omnichannel Personalization</h3>
+          <p class="card-description">
+            Recommendations are delivered instantly across touchpoints: homepage personalization,
+            category page ranking, cart nudges, email product blocks, WhatsApp messages, and retargeting ads.
+            Channel coordination ensures consistent, non-redundant messaging.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="300">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Learn</div>
+          </div>
+          <h3 class="card-title">Outcome-Based Optimization</h3>
+          <p class="card-description">
+            Every click, add-to-cart, purchase, or bounce feeds back into the model. The agent learns
+            which product attributes drive conversions for different customer segments, times of day,
+            and contexts. Performance improves continuously without manual tuning.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Key Capabilities</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-item" data-animate="slide-up" data-delay="0">
+          <div class="feature-icon">🔍</div>
+          <h3 class="feature-title">Intent-Based Discovery</h3>
+          <p class="feature-description">
+            Predicts what customers are shopping for before they explicitly search. Surfaces relevant
+            products based on browsing patterns, seasonal context, and similar customer journeys.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="100">
+          <div class="feature-icon">🎁</div>
+          <h3 class="feature-title">Dynamic Bundling</h3>
+          <p class="feature-description">
+            Creates personalized product bundles in real-time based on complementary purchase patterns,
+            margin optimization, and inventory availability. No manual bundle configuration required.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="200">
+          <div class="feature-icon">💰</div>
+          <h3 class="feature-title">Smart Pricing & Offers</h3>
+          <p class="feature-description">
+            Determines optimal discount levels for individual customers—balancing conversion probability
+            with margin protection. Avoids over-discounting to price-insensitive customers.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="300">
+          <div class="feature-icon">🔄</div>
+          <h3 class="feature-title">Cart Recovery Intelligence</h3>
+          <p class="feature-description">
+            Detects abandonment triggers in real-time and deploys targeted recovery strategies—alternative
+            product suggestions, limited-time offers, or social proof—customized to abandonment reason.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="400">
+          <div class="feature-icon">📦</div>
+          <h3 class="feature-title">Inventory-Aware Recommendations</h3>
+          <p class="feature-description">
+            Balances customer preference with inventory levels and supplier constraints. Automatically
+            shifts recommendations away from out-of-stock items or promotes slow-moving inventory.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="500">
+          <div class="feature-icon">🌐</div>
+          <h3 class="feature-title">Cross-Channel Consistency</h3>
+          <p class="feature-description">
+            Maintains recommendation context across website, mobile app, email, and messaging channels.
+            If a customer browses shoes on mobile, email recommendations continue that journey.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Enterprise Use Cases</h2>
+      </div>
+
+      <div class="grid grid-2" style="margin-top: 60px;">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <h3 class="card-title">Fashion & Apparel Retail</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Seasonal catalogs, size/color variants, and rapidly changing trends
+            make manual merchandising impossible at scale.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Shopping Agent personalizes homepage collections, category rankings,
+            and outfit recommendations based on individual style preferences, past purchases, and trending
+            items. Automatically surfaces new arrivals to high-propensity customers.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 28% increase in add-to-cart rate, 15% higher average order value
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <h3 class="card-title">Electronics & Consumer Tech</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Complex product specifications make discovery difficult. Customers
+            abandon when overwhelmed by choices.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Agent simplifies decision-making by recommending products that match
+            technical requirements inferred from browsing behavior. Suggests complementary accessories
+            (cables, cases, warranties) at optimal moments in the purchase journey.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 35% improvement in product findability, 22% boost in accessory attach rate
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <h3 class="card-title">Grocery & FMCG</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Replenishment purchases are habitual. Limited differentiation leads
+            to price-based competition.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Agent predicts when customers will run out of consumables and proactively
+            nudges reorders via email or app push. Suggests recipe-based bundles and healthier alternatives
+            based on purchase history.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 40% increase in repeat purchase frequency, 18% growth in basket size
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="300">
+          <h3 class="card-title">Luxury & Premium Brands</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Over-discounting damages brand equity. High-value customers expect
+            curated, exclusive experiences.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Agent identifies VIP customers and delivers personalized lookbooks,
+            early access to limited editions, and stylist-level recommendations—without aggressive discounting.
+            Protects margins while driving loyalty.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 50% reduction in discount dependency, 25% increase in customer lifetime value
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Business Outcomes Delivered</h2>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="feature-item text-center" data-animate="scale" data-delay="0">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            +32%
+          </div>
+          <h3 class="feature-title">Conversion Rate Uplift</h3>
+          <p class="feature-description">
+            By showing the right products at the right moments, more browsers become buyers
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="scale" data-delay="100">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            +45%
+          </div>
+          <h3 class="feature-title">Cross-Sell Revenue</h3>
+          <p class="feature-description">
+            Dynamic bundling and complementary recommendations drive incremental purchases
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="scale" data-delay="200">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            -60%
+          </div>
+          <h3 class="feature-title">Time to Launch</h3>
+          <p class="feature-description">
+            Deploy personalized shopping experiences in days, not months of manual setup
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container text-center">
+      <div data-animate="fade">
+        <h2 style="margin-bottom: var(--spacing-3);">See Shopping Agent in Action</h2>
+        <p style="max-width: 700px; margin: 0 auto var(--spacing-4); font-size: 1.125rem; color: var(--text-secondary);">
+          Discover how enterprise brands use Shopping Agent to maximize commerce revenue,
+          reduce discounting, and deliver personalized experiences at scale.
+        </p>
+        <a href="request-demo.html" class="btn btn-primary btn-large">Talk to Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Agents -->
+  <section class="section section-gray">
+    <div class="container">
+      <h3 class="text-center mb-4">Explore Other AI Agents</h3>
+      <div class="grid grid-3">
+        <div class="card" data-animate="slide-up">
+          <div class="card-icon">✍️</div>
+          <h4 class="card-title">Content Agent</h4>
+          <p class="card-description">
+            Generates and optimizes message content continuously across channels
+          </p>
+          <a href="content-agent.html" class="card-link">Learn More →</a>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <div class="card-icon">🎯</div>
+          <h4 class="card-title">Segment Agent</h4>
+          <p class="card-description">
+            Dynamically discovers and refreshes audiences based on real-time intent
+          </p>
+          <a href="segment-agent.html" class="card-link">Learn More →</a>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <div class="card-icon">📊</div>
+          <h4 class="card-title">Insights Agent</h4>
+          <p class="card-description">
+            Converts data into actionable intelligence and next-best-action recommendations
+          </p>
+          <a href="insights-agent.html" class="card-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Agentic Marketing</h4>
+          <ul class="footer-links">
+            <li><a href="../agentic-marketing.html" class="footer-link">What is Agentic Marketing</a></li>
+            <li><a href="../agentic-marketing.html#comparison" class="footer-link">vs Automation & Copilots</a></li>
+            <li><a href="../agentic-marketing.html#how-it-works" class="footer-link">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>AI Agents</h4>
+          <ul class="footer-links">
+            <li><a href="shopping-agent.html" class="footer-link">Shopping Agent</a></li>
+            <li><a href="content-agent.html" class="footer-link">Content Agent</a></li>
+            <li><a href="segment-agent.html" class="footer-link">Segment Agent</a></li>
+            <li><a href="insights-agent.html" class="footer-link">Insights Agent</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="https://netcorecloud.com" class="footer-link" target="_blank">About Netcore</a></li>
+            <li><a href="request-demo.html" class="footer-link">Request Demo</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Netcore Cloud. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>

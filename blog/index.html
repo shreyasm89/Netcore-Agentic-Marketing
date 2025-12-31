@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Agentic Marketing insights, best practices, and thought leadership from Netcore. Learn how autonomous AI agents transform customer engagement.">
+  <meta name="keywords" content="Agentic Marketing Blog, AI Marketing Insights, Marketing Automation, AI Agents">
+  <title>Blog | Netcore Agentic Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-logo">
+        <span>Netcore</span>
+        <span style="color: var(--primary-main);">Agentic Marketing</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="navbar-toggle-icon"></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li class="navbar-item">
+          <a href="../index.html" class="navbar-link">Home</a>
+        </li>
+        <li class="navbar-item">
+          <a href="../agentic-marketing.html" class="navbar-link">Agentic Marketing</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#" class="navbar-link">AI Agents</a>
+          <ul class="navbar-dropdown">
+            <li class="navbar-dropdown-item">
+              <a href="../pages/shopping-agent.html" class="navbar-dropdown-link">Shopping Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="../pages/content-agent.html" class="navbar-dropdown-link">Content Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="../pages/segment-agent.html" class="navbar-dropdown-link">Segment Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="../pages/insights-agent.html" class="navbar-dropdown-link">Insights Agent</a>
+            </li>
+          </ul>
+        </li>
+        <li class="navbar-item">
+          <a href="index.html" class="navbar-link">Blog</a>
+        </li>
+        <li class="navbar-item">
+          <a href="../pages/request-demo.html" class="btn btn-primary btn-small">Request Demo</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="padding: var(--spacing-8) 0;">
+    <div class="container">
+      <div class="text-center" data-animate="fade">
+        <h1 class="hero-title">Agentic Marketing Insights</h1>
+        <p class="hero-subtitle">
+          Explore thought leadership, best practices, and the future of autonomous marketing intelligence
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Post Section -->
+  <section class="section">
+    <div class="container">
+      <div class="card" data-animate="slide-up" style="padding: var(--spacing-5); background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-main) 100%); color: var(--primary-contrast);">
+        <div style="display: flex; flex-wrap: wrap; gap: var(--spacing-4); align-items: center;">
+          <div style="flex: 1; min-width: 300px;">
+            <span class="badge" style="background-color: rgba(255,255,255,0.2);">FEATURED</span>
+            <h2 style="color: var(--primary-contrast); margin-top: var(--spacing-2); margin-bottom: var(--spacing-2);">
+              What is Agentic Marketing? The Complete Guide
+            </h2>
+            <p style="color: rgba(255,255,255,0.9); font-size: 1.125rem; line-height: 1.6; margin-bottom: var(--spacing-3);">
+              Discover how autonomous AI agents are transforming customer engagement from reactive automation to proactive intelligence. Learn the core principles, key differences from traditional marketing automation, and why enterprise brands are making the shift.
+            </p>
+            <div style="display: flex; gap: var(--spacing-2); align-items: center; flex-wrap: wrap;">
+              <a href="what-is-agentic-marketing.html" class="btn btn-outlined" style="border-color: white; color: white;">
+                Read Article →
+              </a>
+              <span style="color: rgba(255,255,255,0.8); font-size: 0.875rem;">15 min read</span>
+            </div>
+          </div>
+          <div style="flex: 1; min-width: 300px; text-align: center;">
+            <div style="background-color: rgba(255,255,255,0.1); padding: var(--spacing-4); border-radius: var(--radius-lg);">
+              <div style="font-size: 4rem; margin-bottom: var(--spacing-2);">🎯</div>
+              <p style="color: rgba(255,255,255,0.9); margin: 0;">The definitive resource on Agentic Marketing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter/Category Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="text-center mb-4">
+        <h2 data-animate="slide-up">Latest Articles</h2>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="flex flex-center gap-2 mb-5" style="flex-wrap: wrap; justify-content: center;" data-animate="slide-up" data-delay="100">
+        <button class="btn btn-outlined btn-small category-filter active" data-category="all">All Posts</button>
+        <button class="btn btn-outlined btn-small category-filter" data-category="fundamentals">Fundamentals</button>
+        <button class="btn btn-outlined btn-small category-filter" data-category="agents">AI Agents</button>
+        <button class="btn btn-outlined btn-small category-filter" data-category="use-cases">Use Cases</button>
+        <button class="btn btn-outlined btn-small category-filter" data-category="industry">Industry Insights</button>
+        <button class="btn btn-outlined btn-small category-filter" data-category="trends">Trends</button>
+      </div>
+
+      <!-- Blog Grid -->
+      <div class="grid grid-3" id="blog-grid">
+        <!-- Post 1 -->
+        <article class="card" data-animate="slide-up" data-delay="0" data-category="fundamentals">
+          <span class="badge mb-2" style="width: fit-content;">Fundamentals</span>
+          <h3 class="card-title">
+            <a href="what-is-agentic-marketing.html" style="color: var(--text-primary);">
+              What is Agentic Marketing? The Complete Guide
+            </a>
+          </h3>
+          <p class="card-description">
+            Understand the paradigm shift from rule-based automation to autonomous AI agents that observe, decide, execute, and learn continuously.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">15 min read</span>
+            <a href="what-is-agentic-marketing.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="card" data-animate="slide-up" data-delay="100" data-category="fundamentals">
+          <span class="badge mb-2" style="width: fit-content;">Fundamentals</span>
+          <h3 class="card-title">
+            <a href="agentic-marketing-vs-marketing-automation.html" style="color: var(--text-primary);">
+              Agentic Marketing vs Marketing Automation: Key Differences
+            </a>
+          </h3>
+          <p class="card-description">
+            A comprehensive comparison of autonomous agents and traditional automation platforms. Learn why static rules can't compete with adaptive intelligence.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">12 min read</span>
+            <a href="agentic-marketing-vs-marketing-automation.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 3 -->
+        <article class="card" data-animate="slide-up" data-delay="200" data-category="agents">
+          <span class="badge mb-2" style="width: fit-content;">AI Agents</span>
+          <h3 class="card-title">
+            <a href="shopping-agent-ecommerce-revenue.html" style="color: var(--text-primary);">
+              How Shopping Agent Drives 30%+ Revenue Uplift in Ecommerce
+            </a>
+          </h3>
+          <p class="card-description">
+            Real-world case studies showing how autonomous product recommendations, dynamic bundling, and cart recovery intelligence maximize commerce revenue.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">10 min read</span>
+            <a href="shopping-agent-ecommerce-revenue.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 4 -->
+        <article class="card" data-animate="slide-up" data-delay="0" data-category="agents">
+          <span class="badge mb-2" style="width: fit-content;">AI Agents</span>
+          <h3 class="card-title">
+            <a href="content-agent-optimization.html" style="color: var(--text-primary);">
+              Content Agent: Moving Beyond A/B Testing
+            </a>
+          </h3>
+          <p class="card-description">
+            Discover how continuous content experimentation and dynamic message optimization outperform traditional sequential testing by 5x.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">11 min read</span>
+            <a href="content-agent-optimization.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 5 -->
+        <article class="card" data-animate="slide-up" data-delay="100" data-category="use-cases">
+          <span class="badge mb-2" style="width: fit-content;">Use Cases</span>
+          <h3 class="card-title">
+            <a href="dynamic-segmentation-real-time.html" style="color: var(--text-primary);">
+              Why Static Segments Fail: The Case for Dynamic Audiences
+            </a>
+          </h3>
+          <p class="card-description">
+            Learn how real-time intent detection and auto-refreshing micro-audiences deliver 55% better targeting precision than demographic segments.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">9 min read</span>
+            <a href="dynamic-segmentation-real-time.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 6 -->
+        <article class="card" data-animate="slide-up" data-delay="200" data-category="industry">
+          <span class="badge mb-2" style="width: fit-content;">Industry Insights</span>
+          <h3 class="card-title">
+            <a href="agentic-marketing-bfsi.html" style="color: var(--text-primary);">
+              Agentic Marketing in BFSI: Compliance Meets Intelligence
+            </a>
+          </h3>
+          <p class="card-description">
+            How banking, insurance, and fintech brands use autonomous agents while maintaining regulatory compliance and trust.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">13 min read</span>
+            <a href="agentic-marketing-bfsi.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 7 -->
+        <article class="card" data-animate="slide-up" data-delay="0" data-category="trends">
+          <span class="badge mb-2" style="width: fit-content;">Trends</span>
+          <h3 class="card-title">
+            <a href="ai-copilots-vs-agents.html" style="color: var(--text-primary);">
+              AI Copilots vs Agentic Systems: Understanding the Difference
+            </a>
+          </h3>
+          <p class="card-description">
+            Why assistant-based AI (ChatGPT, Jasper) and autonomous agents serve fundamentally different purposes in marketing operations.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">8 min read</span>
+            <a href="ai-copilots-vs-agents.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 8 -->
+        <article class="card" data-animate="slide-up" data-delay="100" data-category="use-cases">
+          <span class="badge mb-2" style="width: fit-content;">Use Cases</span>
+          <h3 class="card-title">
+            <a href="insights-agent-decision-intelligence.html" style="color: var(--text-primary);">
+              From Dashboards to Decisions: The Insights Agent Advantage
+            </a>
+          </h3>
+          <p class="card-description">
+            How autonomous analytics reduce time-to-insight by 85% and help CMOs make faster, more confident strategic decisions.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">10 min read</span>
+            <a href="insights-agent-decision-intelligence.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+
+        <!-- Post 9 -->
+        <article class="card" data-animate="slide-up" data-delay="200" data-category="industry">
+          <span class="badge mb-2" style="width: fit-content;">Industry Insights</span>
+          <h3 class="card-title">
+            <a href="retail-personalization-scale.html" style="color: var(--text-primary);">
+              Retail Personalization at Scale: Lessons from Leading Brands
+            </a>
+          </h3>
+          <p class="card-description">
+            Case studies from fashion, electronics, and grocery retailers achieving 1:1 personalization for millions of customers autonomously.
+          </p>
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: var(--spacing-2); border-top: 1px solid var(--divider);">
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">14 min read</span>
+            <a href="retail-personalization-scale.html" class="card-link">Read More →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter CTA -->
+  <section class="section section-dark">
+    <div class="container text-center">
+      <div data-animate="fade">
+        <h2 style="margin-bottom: var(--spacing-2);">Stay Updated on Agentic Marketing</h2>
+        <p style="max-width: 700px; margin: 0 auto var(--spacing-4); font-size: 1.125rem;">
+          Get the latest insights, case studies, and best practices delivered to your inbox monthly.
+        </p>
+        <form style="max-width: 500px; margin: 0 auto; display: flex; gap: var(--spacing-2); flex-wrap: wrap;">
+          <input
+            type="email"
+            placeholder="Enter your email"
+            class="form-input"
+            style="flex: 1; min-width: 250px;"
+            required
+          >
+          <button type="submit" class="btn btn-secondary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Agentic Marketing</h4>
+          <ul class="footer-links">
+            <li><a href="../agentic-marketing.html" class="footer-link">What is Agentic Marketing</a></li>
+            <li><a href="../agentic-marketing.html#comparison" class="footer-link">vs Automation & Copilots</a></li>
+            <li><a href="../agentic-marketing.html#how-it-works" class="footer-link">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>AI Agents</h4>
+          <ul class="footer-links">
+            <li><a href="../pages/shopping-agent.html" class="footer-link">Shopping Agent</a></li>
+            <li><a href="../pages/content-agent.html" class="footer-link">Content Agent</a></li>
+            <li><a href="../pages/segment-agent.html" class="footer-link">Segment Agent</a></li>
+            <li><a href="../pages/insights-agent.html" class="footer-link">Insights Agent</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Blog</a></li>
+            <li><a href="../pages/request-demo.html" class="footer-link">Request Demo</a></li>
+            <li><a href="https://netcorecloud.com" class="footer-link" target="_blank">About Netcore</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Netcore Cloud. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+
+  <!-- Blog Filter Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      const filterButtons = document.querySelectorAll('.category-filter');
+      const blogPosts = document.querySelectorAll('#blog-grid article');
+
+      filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+          const category = this.dataset.category;
+
+          // Update active state
+          filterButtons.forEach(btn => btn.classList.remove('active'));
+          this.classList.add('active');
+
+          // Filter posts
+          blogPosts.forEach(post => {
+            if (category === 'all' || post.dataset.category === category) {
+              post.style.display = 'flex';
+            } else {
+              post.style.display = 'none';
+            }
+          });
+        });
+      });
+    });
+  </script>
+</body>
+</html>

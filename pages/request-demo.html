@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a demo of Netcore's Agentic Marketing platform. See autonomous AI agents drive revenue, reduce execution time, and scale personalization.">
+  <meta name="keywords" content="Agentic Marketing Demo, Netcore Demo, AI Marketing Platform, Request Demo">
+  <title>Request a Demo | Netcore Agentic Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-logo">
+        <span>Netcore</span>
+        <span style="color: var(--primary-main);">Agentic Marketing</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="navbar-toggle-icon"></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li class="navbar-item">
+          <a href="../index.html" class="navbar-link">Home</a>
+        </li>
+        <li class="navbar-item">
+          <a href="../agentic-marketing.html" class="navbar-link">Agentic Marketing</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#" class="navbar-link">AI Agents</a>
+          <ul class="navbar-dropdown">
+            <li class="navbar-dropdown-item">
+              <a href="shopping-agent.html" class="navbar-dropdown-link">Shopping Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="content-agent.html" class="navbar-dropdown-link">Content Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="segment-agent.html" class="navbar-dropdown-link">Segment Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="insights-agent.html" class="navbar-dropdown-link">Insights Agent</a>
+            </li>
+          </ul>
+        </li>
+        <li class="navbar-item">
+          <a href="../blog/index.html" class="navbar-link">Blog</a>
+        </li>
+        <li class="navbar-item">
+          <a href="request-demo.html" class="btn btn-primary btn-small">Request Demo</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="padding: var(--spacing-8) 0;">
+    <div class="container">
+      <div class="text-center" data-animate="fade">
+        <h1 class="hero-title" style="margin-bottom: var(--spacing-2);">See Agentic Marketing in Action</h1>
+        <p class="hero-subtitle" style="margin-bottom: 0;">
+          Discover how autonomous AI agents drive measurable revenue impact, accelerate execution,
+          and scale personalization for enterprise brands.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Value Proposition Section -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">What You'll See in Your Demo</h2>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <div class="card-icon">🎯</div>
+          <h3 class="card-title">Autonomous Agent Operations</h3>
+          <p class="card-description">
+            Watch how Shopping, Content, Segment, and Insights Agents work together autonomously—observing
+            customer signals, making decisions, executing actions, and learning from outcomes in real-time.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <div class="card-icon">📊</div>
+          <h3 class="card-title">Revenue Impact Analysis</h3>
+          <p class="card-description">
+            See benchmarks from similar enterprise brands—conversion uplift, engagement improvements,
+            revenue growth, and time savings achieved through agentic automation.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <div class="card-icon">🛠️</div>
+          <h3 class="card-title">Implementation Roadmap</h3>
+          <p class="card-description">
+            Understand deployment timelines, integration requirements, goal-setting frameworks, and
+            how to shift from traditional automation to agentic systems.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div style="max-width: 700px; margin: 0 auto;">
+        <div class="text-center mb-5">
+          <h2 data-animate="slide-up">Request Your Personalized Demo</h2>
+          <p data-animate="slide-up" data-delay="100" style="font-size: 1.125rem; color: var(--text-secondary);">
+            Complete the form below and our team will contact you within 24 hours to schedule
+            a demo tailored to your business goals and use cases.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200" style="padding: var(--spacing-4);">
+          <form data-form="validate" id="demo-form">
+            <div class="form-group">
+              <label for="fullName" class="form-label">Full Name *</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                class="form-input"
+                data-validate="required"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Work Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                data-validate="required|workEmail"
+                placeholder="you@company.com"
+                required
+              >
+              <small style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 4px; display: block;">
+                Please use your work email (not Gmail, Yahoo, Rediffmail, etc.)
+              </small>
+            </div>
+
+            <div class="form-group">
+              <label for="company" class="form-label">Company Name *</label>
+              <input
+                type="text"
+                id="company"
+                name="company"
+                class="form-input"
+                data-validate="required"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="jobTitle" class="form-label">Job Title *</label>
+              <input
+                type="text"
+                id="jobTitle"
+                name="jobTitle"
+                class="form-input"
+                data-validate="required"
+                placeholder="e.g., CMO, VP Marketing, Head of Growth"
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="industry" class="form-label">Industry *</label>
+              <select
+                id="industry"
+                name="industry"
+                class="form-select"
+                data-validate="required"
+                required
+              >
+                <option value="">Select your industry</option>
+                <option value="retail">Retail & Ecommerce</option>
+                <option value="bfsi">BFSI (Banking, Financial Services, Insurance)</option>
+                <option value="travel">Travel & Hospitality</option>
+                <option value="saas">SaaS & Technology</option>
+                <option value="media">Media & Entertainment</option>
+                <option value="healthcare">Healthcare & Wellness</option>
+                <option value="education">Education & EdTech</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="companySize" class="form-label">Company Size *</label>
+              <select
+                id="companySize"
+                name="companySize"
+                class="form-select"
+                data-validate="required"
+                required
+              >
+                <option value="">Select company size</option>
+                <option value="1-50">1-50 employees</option>
+                <option value="51-200">51-200 employees</option>
+                <option value="201-500">201-500 employees</option>
+                <option value="501-1000">501-1,000 employees</option>
+                <option value="1001-5000">1,001-5,000 employees</option>
+                <option value="5001+">5,001+ employees</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="useCase" class="form-label">Primary Use Case *</label>
+              <select
+                id="useCase"
+                name="useCase"
+                class="form-select"
+                data-validate="required"
+                required
+              >
+                <option value="">What are you looking to achieve?</option>
+                <option value="commerce">Increase ecommerce revenue & conversion</option>
+                <option value="engagement">Improve customer engagement & retention</option>
+                <option value="personalization">Scale 1:1 personalization</option>
+                <option value="efficiency">Reduce marketing execution time</option>
+                <option value="segmentation">Eliminate manual segmentation</option>
+                <option value="insights">Accelerate decision-making with AI insights</option>
+                <option value="omnichannel">Orchestrate omnichannel campaigns</option>
+                <option value="other">Other / Multiple goals</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="challenges" class="form-label">Current Challenges (Optional)</label>
+              <textarea
+                id="challenges"
+                name="challenges"
+                class="form-textarea"
+                placeholder="Tell us about your current marketing challenges or what you'd like to see in the demo..."
+                rows="4"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="phone" class="form-label">Phone Number *</label>
+              <div style="display: flex; gap: 8px;">
+                <input
+                  type="text"
+                  id="phoneCode"
+                  name="phoneCode"
+                  class="form-input"
+                  value="+91"
+                  readonly
+                  style="width: 80px; background-color: var(--background-paper);"
+                >
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  class="form-input"
+                  data-validate="required|indianMobile"
+                  placeholder="9876543210"
+                  style="flex: 1;"
+                  required
+                >
+              </div>
+              <small style="color: var(--text-secondary); font-size: 0.875rem; margin-top: 4px; display: block;">
+                Enter 10-digit Indian mobile number
+              </small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-large btn-block">
+              Request Demo
+            </button>
+
+            <p style="font-size: 0.875rem; color: var(--text-secondary); margin-top: var(--spacing-2); text-align: center;">
+              By submitting this form, you agree to receive communications from Netcore.
+              We respect your privacy and will never share your information.
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who This Is For Section -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Is Agentic Marketing Right for You?</h2>
+        <p data-animate="slide-up" data-delay="100" style="max-width: 800px; margin: 0 auto; font-size: 1.125rem;">
+          Netcore's Agentic Marketing is purpose-built for enterprise brands and high-growth
+          companies facing these challenges:
+        </p>
+      </div>
+
+      <div class="grid grid-2" style="margin-top: 60px;">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <h3 class="card-title">✓ You're a fit if you...</h3>
+          <ul style="line-height: 1.75; color: var(--text-secondary); list-style: none; padding: 0;">
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Have customer databases with 100K+ contacts or growing rapidly
+            </li>
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Operate across multiple channels (email, SMS, push, WhatsApp, onsite)
+            </li>
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Struggle to scale personalization without massive team expansion
+            </li>
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Need faster campaign execution and optimization cycles
+            </li>
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Want to reduce dependency on manual segment updates and A/B tests
+            </li>
+            <li style="margin-bottom: 12px; padding-left: 24px; position: relative;">
+              <span style="position: absolute; left: 0; color: var(--success); font-weight: 700;">✓</span>
+              Are ready to shift from execution tasks to strategic marketing
+            </li>
+          </ul>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100" style="background-color: var(--background-paper);">
+          <h3 class="card-title">Ideal Customer Profile</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Industries:</strong><br>
+            Retail, Ecommerce, BFSI, Travel, SaaS, Media, Digital-first B2C brands
+          </p>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Company Stage:</strong><br>
+            Growth-stage startups, mid-market leaders, enterprise organizations
+          </p>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Team Roles:</strong><br>
+            CMOs, VP/Head of Marketing, Growth Leaders, Digital Marketing Heads, Martech Teams
+          </p>
+          <p class="card-description">
+            <strong>Use Cases:</strong><br>
+            Revenue growth, customer retention, personalization at scale, marketing efficiency
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What Happens Next Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">What Happens After You Submit</h2>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="feature-item text-center" data-animate="slide-up" data-delay="0">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            1
+          </div>
+          <h3 class="feature-title">Discovery Call (30 min)</h3>
+          <p class="feature-description">
+            Our team contacts you within 24 hours to understand your business goals, current challenges,
+            and specific use cases you'd like to explore.
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="slide-up" data-delay="100">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            2
+          </div>
+          <h3 class="feature-title">Personalized Demo (45 min)</h3>
+          <p class="feature-description">
+            We prepare a customized demo showing how Agentic Marketing solves your specific challenges—using
+            your industry context and relevant use cases.
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="slide-up" data-delay="200">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            3
+          </div>
+          <h3 class="feature-title">Implementation Planning</h3>
+          <p class="feature-description">
+            If there's a fit, we outline deployment timelines, integration requirements, success metrics,
+            and ROI expectations for your organization.
+          </p>
+        </div>
+      </div>
+
+      <div class="text-center mt-5" data-animate="fade" data-delay="300">
+        <p style="font-size: 1.125rem; max-width: 700px; margin: 0 auto;">
+          No pressure, no obligations. Our goal is to help you understand if Agentic Marketing
+          is the right fit for your growth objectives.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="section">
+    <div class="container container-narrow">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Frequently Asked Questions</h2>
+      </div>
+
+      <div data-animate="slide-up" data-delay="100">
+        <div class="card mb-3">
+          <h4 style="margin-bottom: var(--spacing-1);">How long does implementation take?</h4>
+          <p style="margin: 0; color: var(--text-secondary); line-height: 1.75;">
+            Most enterprise customers are live within 6-8 weeks, depending on integration complexity and
+            data readiness. We provide dedicated implementation support and phased rollout options.
+          </p>
+        </div>
+
+        <div class="card mb-3">
+          <h4 style="margin-bottom: var(--spacing-1);">Do we need to replace our existing marketing stack?</h4>
+          <p style="margin: 0; color: var(--text-secondary); line-height: 1.75;">
+            No. Netcore's Agentic Marketing integrates with your existing CRM, ecommerce platform, analytics
+            tools, and data warehouse. You can migrate gradually or run agents alongside current systems.
+          </p>
+        </div>
+
+        <div class="card mb-3">
+          <h4 style="margin-bottom: var(--spacing-1);">How much control do we have over agent behavior?</h4>
+          <p style="margin: 0; color: var(--text-secondary); line-height: 1.75;">
+            Complete control. You set business goals, define guardrails (budget caps, frequency limits,
+            brand guidelines), and approve strategies. Agents operate autonomously within your constraints,
+            and you can override or adjust at any time.
+          </p>
+        </div>
+
+        <div class="card mb-3">
+          <h4 style="margin-bottom: var(--spacing-1);">What kind of ROI should we expect?</h4>
+          <p style="margin: 0; color: var(--text-secondary); line-height: 1.75;">
+            Typical outcomes include 25-40% conversion rate improvements, 30-50% reduction in manual marketing
+            effort, and 3-5x faster campaign execution. Specific ROI depends on your baseline performance and
+            use cases—we'll model this during the demo.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4 style="margin-bottom: var(--spacing-1);">Is our data secure and compliant?</h4>
+          <p style="margin: 0; color: var(--text-secondary); line-height: 1.75;">
+            Yes. Netcore is SOC 2 Type II certified, GDPR compliant, and supports region-specific data residency
+            requirements. All agent operations include built-in compliance monitoring and audit trails.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA Section -->
+  <section class="section section-gray">
+    <div class="container text-center">
+      <div data-animate="fade">
+        <h2 style="margin-bottom: var(--spacing-3);">Ready to Transform Your Marketing?</h2>
+        <p style="max-width: 700px; margin: 0 auto var(--spacing-4); font-size: 1.125rem; color: var(--text-secondary);">
+          Join leading enterprise brands already using Agentic Marketing to drive autonomous growth,
+          scale personalization, and shift from execution to strategy.
+        </p>
+        <a href="#demo-form" class="btn btn-primary btn-large">Request Your Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Agentic Marketing</h4>
+          <ul class="footer-links">
+            <li><a href="../agentic-marketing.html" class="footer-link">What is Agentic Marketing</a></li>
+            <li><a href="../agentic-marketing.html#comparison" class="footer-link">vs Automation & Copilots</a></li>
+            <li><a href="../agentic-marketing.html#how-it-works" class="footer-link">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>AI Agents</h4>
+          <ul class="footer-links">
+            <li><a href="shopping-agent.html" class="footer-link">Shopping Agent</a></li>
+            <li><a href="content-agent.html" class="footer-link">Content Agent</a></li>
+            <li><a href="segment-agent.html" class="footer-link">Segment Agent</a></li>
+            <li><a href="insights-agent.html" class="footer-link">Insights Agent</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="https://netcorecloud.com" class="footer-link" target="_blank">About Netcore</a></li>
+            <li><a href="request-demo.html" class="footer-link">Request Demo</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Netcore Cloud. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+  <script src="../js/form.js" defer></script>
+</body>
+</html>

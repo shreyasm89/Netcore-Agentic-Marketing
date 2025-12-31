@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Segment Agent by Netcore - Autonomous AI that dynamically discovers and refreshes micro-audiences based on real-time intent and behavior.">
+  <meta name="keywords" content="Segment Agent, Dynamic Segmentation, Audience Discovery, Intent-Based Targeting, AI Segmentation">
+  <title>Segment Agent | Netcore Agentic Marketing</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-logo">
+        <span>Netcore</span>
+        <span style="color: var(--primary-main);">Agentic Marketing</span>
+      </a>
+
+      <button class="navbar-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="navbar-toggle-icon"></span>
+      </button>
+
+      <ul class="navbar-menu">
+        <li class="navbar-item">
+          <a href="../index.html" class="navbar-link">Home</a>
+        </li>
+        <li class="navbar-item">
+          <a href="../agentic-marketing.html" class="navbar-link">Agentic Marketing</a>
+        </li>
+        <li class="navbar-item">
+          <a href="#" class="navbar-link">AI Agents</a>
+          <ul class="navbar-dropdown">
+            <li class="navbar-dropdown-item">
+              <a href="shopping-agent.html" class="navbar-dropdown-link">Shopping Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="content-agent.html" class="navbar-dropdown-link">Content Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="segment-agent.html" class="navbar-dropdown-link">Segment Agent</a>
+            </li>
+            <li class="navbar-dropdown-item">
+              <a href="insights-agent.html" class="navbar-dropdown-link">Insights Agent</a>
+            </li>
+          </ul>
+        </li>
+        <li class="navbar-item">
+          <a href="../blog/index.html" class="navbar-link">Blog</a>
+        </li>
+        <li class="navbar-item">
+          <a href="request-demo.html" class="btn btn-primary btn-small">Request Demo</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div data-animate="fade">
+        <div style="display: inline-block; background: rgba(255,255,255,0.1); padding: 8px 16px; border-radius: 20px; margin-bottom: 16px;">
+          <span style="font-size: 32px;">🎯</span>
+          <span style="margin-left: 8px; font-weight: 600; color: var(--primary-light);">AI AGENT</span>
+        </div>
+        <h1 class="hero-title">Segment Agent</h1>
+        <p class="hero-subtitle">
+          Autonomous audience intelligence that eliminates static segments by dynamically discovering
+          and refreshing micro-audiences based on real-time intent and behavior.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem Section -->
+  <section class="section">
+    <div class="container container-narrow">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">The Challenge: Static Segments Become Stale</h2>
+      </div>
+
+      <div data-animate="slide-up" data-delay="100">
+        <p style="font-size: 1.125rem; line-height: 1.75; margin-bottom: var(--spacing-3);">
+          Traditional segmentation relies on <strong>fixed rules and demographic attributes that quickly
+          become outdated</strong>. Customer intent and behavior change constantly, but manual segment
+          updates can't keep pace—leading to irrelevant targeting and wasted spend.
+        </p>
+
+        <div class="card mt-4" style="background-color: var(--background-paper);">
+          <h3 class="mb-3">Why Traditional Segmentation Fails</h3>
+          <ul style="line-height: 1.75; color: var(--text-secondary);">
+            <li style="margin-bottom: 12px;">
+              <strong>Rigid criteria:</strong> "VIP customers who purchased in the last 90 days" misses
+              customers whose intent shifted yesterday
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Manual maintenance:</strong> Marketing teams spend hours updating segment definitions,
+              refreshing audience lists, and excluding unsubscribes
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Demographic assumptions:</strong> Age, location, and past behavior don't predict
+              current intent—a "dormant" customer might be actively browsing today
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Segment overlap:</strong> Customers qualify for multiple segments, creating targeting
+              conflicts, message fatigue, and unclear attribution
+            </li>
+            <li style="margin-bottom: 12px;">
+              <strong>Batch refresh cycles:</strong> Nightly or weekly segment updates mean campaigns
+              target yesterday's customer state, not today's
+            </li>
+          </ul>
+        </div>
+
+        <p style="font-size: 1.125rem; line-height: 1.75; margin-top: var(--spacing-4);">
+          The consequence? Irrelevant messages, lower engagement, higher unsubscribe rates, and campaigns
+          that miss the window of opportunity when customer intent is highest.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">How Segment Agent Works Autonomously</h2>
+        <p data-animate="slide-up" data-delay="100" style="max-width: 800px; margin: 0 auto; font-size: 1.125rem;">
+          Segment Agent continuously discovers high-intent micro-audiences, refreshes membership in real-time,
+          and optimizes targeting precision—eliminating manual segment management.
+        </p>
+      </div>
+
+      <div class="grid grid-2" style="margin-top: 60px;">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Discover</div>
+          </div>
+          <h3 class="card-title">Intent Pattern Recognition</h3>
+          <p class="card-description">
+            The agent analyzes behavioral signals—page views, product searches, cart activity, email clicks,
+            time-on-site, and cross-session patterns—to identify emerging intent clusters. It discovers
+            micro-audiences ("users browsing premium headphones after midnight") that human-defined rules
+            would never capture.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Refresh</div>
+          </div>
+          <h3 class="card-title">Real-Time Membership Updates</h3>
+          <p class="card-description">
+            Audience membership updates continuously as customer behavior changes. A customer enters
+            a "high purchase intent" segment the moment they add to cart, and exits when intent signals
+            fade. No batch processing. No stale lists.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Optimize</div>
+          </div>
+          <h3 class="card-title">Precision Targeting</h3>
+          <p class="card-description">
+            The agent evaluates segment performance—which micro-audiences convert, engage, or churn—and
+            automatically adjusts targeting criteria to maximize relevance. Low-performing segments are
+            retired; high-performers are expanded and refined.
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="300">
+          <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 16px;">
+            <div class="badge">Coordinate</div>
+          </div>
+          <h3 class="card-title">Cross-Agent Orchestration</h3>
+          <p class="card-description">
+            Segment Agent coordinates with Content Agent (customized messaging per micro-audience) and
+            Shopping Agent (personalized product recommendations). Prevents message fatigue by managing
+            frequency caps and channel prioritization across overlapping segments.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities Section -->
+  <section class="section">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Key Capabilities</h2>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-item" data-animate="slide-up" data-delay="0">
+          <div class="feature-icon">⚡</div>
+          <h3 class="feature-title">Real-Time Intent Detection</h3>
+          <p class="feature-description">
+            Identifies customers entering high-intent states (cart abandonment, category deep-dive,
+            price comparison) and dynamically adds them to action-ready micro-audiences instantly.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="100">
+          <div class="feature-icon">🔄</div>
+          <h3 class="feature-title">Auto-Expiring Segments</h3>
+          <p class="feature-description">
+            Segments have intelligent lifespans. "Flash sale interest" expires after 24 hours.
+            "Cart abandoners" exit after purchase. No manual cleanup required.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="200">
+          <div class="feature-icon">🧩</div>
+          <h3 class="feature-title">Behavioral Clustering</h3>
+          <p class="feature-description">
+            Discovers hidden audience patterns through unsupervised learning—identifying lookalike
+            groups, unexpected affinities, and emerging customer archetypes marketers wouldn't manually define.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="300">
+          <div class="feature-icon">📍</div>
+          <h3 class="feature-title">Contextual Enrichment</h3>
+          <p class="feature-description">
+            Augments behavioral data with contextual signals—device type, location, time of day, weather,
+            local events—to create hyper-specific micro-audiences for timely, relevant messaging.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="400">
+          <div class="feature-icon">🎚️</div>
+          <h3 class="feature-title">Propensity Scoring</h3>
+          <p class="feature-description">
+            Assigns likelihood scores (purchase propensity, churn risk, upsell readiness) to prioritize
+            targeting efforts. Focus spend on high-probability audiences, not broad segments.
+          </p>
+        </div>
+
+        <div class="feature-item" data-animate="slide-up" data-delay="500">
+          <div class="feature-icon">🚫</div>
+          <h3 class="feature-title">Automatic Suppression</h3>
+          <p class="feature-description">
+            Manages exclusions autonomously—recently purchased customers exit "abandoned cart" segments,
+            high-fatigue users enter cooldown periods, unsubscribers are globally suppressed.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Use Cases Section -->
+  <section class="section section-gray">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Enterprise Use Cases</h2>
+      </div>
+
+      <div class="grid grid-2" style="margin-top: 60px;">
+        <div class="card" data-animate="slide-up" data-delay="0">
+          <h3 class="card-title">BFSI - Lifecycle Stage Transitions</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Banking customers move between lifecycle stages (onboarding, active,
+            dormant, churn risk) unpredictably. Manual segment updates lag behind customer state changes.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Segment Agent detects early signals of lifecycle transitions—login
+            frequency drops, transaction patterns shift, support queries increase—and dynamically moves
+            customers between retention, upsell, and reactivation audiences in real-time.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 45% improvement in churn prediction accuracy, 30% faster intervention response
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <h3 class="card-title">Retail - Seasonal Intent Shifts</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Customer intent changes rapidly during promotional periods (Black Friday,
+            holiday season). Static "deal hunters" segments miss emerging opportunities.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Agent identifies micro-audiences based on real-time browsing spikes
+            ("users comparing TV prices in the last hour"), inventory constraints ("customers interested in
+            low-stock items"), and competitive price checks. Targets time-sensitive offers instantly.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 60% increase in flash sale conversion, 25% reduction in excess inventory
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <h3 class="card-title">Digital-First Brands - Engagement Recovery</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Broad "inactive users" segments include customers with different
+            disengagement reasons and reactivation potential.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Segment Agent creates nuanced micro-audiences within "dormant" users—those
+            who stopped due to price sensitivity (offer discount), feature confusion (send tutorial), or
+            competitor switch (highlight differentiators). Each gets tailored re-engagement messaging.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 2x win-back rate compared to generic reactivation campaigns
+          </p>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="300">
+          <h3 class="card-title">Subscription Services - Upsell Timing</h3>
+          <p class="card-description" style="margin-bottom: var(--spacing-2);">
+            <strong>Challenge:</strong> Upselling too early annoys new users; too late misses the engagement
+            window. Static timing rules underperform.
+          </p>
+          <p class="card-description">
+            <strong>Solution:</strong> Agent detects "upgrade readiness" signals—feature usage hitting plan
+            limits, power-user behaviors, engagement velocity—and dynamically creates "upsell ready" audiences.
+            Timing adapts to individual customer journeys, not calendar days.
+          </p>
+          <p class="card-description" style="margin-top: var(--spacing-2); color: var(--success); font-weight: 600;">
+            Result: 40% higher upsell acceptance rate, 20% shorter time-to-upgrade
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Outcomes Section -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 data-animate="slide-up">Business Outcomes Delivered</h2>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="feature-item text-center" data-animate="scale" data-delay="0">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            +55%
+          </div>
+          <h3 class="feature-title">Targeting Precision</h3>
+          <p class="feature-description">
+            Real-time intent-based audiences deliver higher relevance than static demographic segments
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="scale" data-delay="100">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            -80%
+          </div>
+          <h3 class="feature-title">Segment Management Effort</h3>
+          <p class="feature-description">
+            Eliminate manual segment creation, maintenance, and refresh cycles
+          </p>
+        </div>
+
+        <div class="feature-item text-center" data-animate="scale" data-delay="200">
+          <div style="font-size: 3rem; font-weight: 700; color: var(--primary-light); margin-bottom: 8px;">
+            3x
+          </div>
+          <h3 class="feature-title">Micro-Audience Discovery</h3>
+          <p class="feature-description">
+            Uncover hidden high-intent audiences that manual segmentation would never identify
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section">
+    <div class="container text-center">
+      <div data-animate="fade">
+        <h2 style="margin-bottom: var(--spacing-3);">See Segment Agent in Action</h2>
+        <p style="max-width: 700px; margin: 0 auto var(--spacing-4); font-size: 1.125rem; color: var(--text-secondary);">
+          Discover how enterprise brands use Segment Agent to eliminate static segments,
+          maximize targeting precision, and shift from demographic guesses to intent certainty.
+        </p>
+        <a href="request-demo.html" class="btn btn-primary btn-large">Talk to Our Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Related Agents -->
+  <section class="section section-gray">
+    <div class="container">
+      <h3 class="text-center mb-4">Explore Other AI Agents</h3>
+      <div class="grid grid-3">
+        <div class="card" data-animate="slide-up">
+          <div class="card-icon">🛍️</div>
+          <h4 class="card-title">Shopping Agent</h4>
+          <p class="card-description">
+            Optimizes product discovery and recommendations to maximize commerce revenue
+          </p>
+          <a href="shopping-agent.html" class="card-link">Learn More →</a>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="100">
+          <div class="card-icon">✍️</div>
+          <h4 class="card-title">Content Agent</h4>
+          <p class="card-description">
+            Generates and optimizes message content continuously across channels
+          </p>
+          <a href="content-agent.html" class="card-link">Learn More →</a>
+        </div>
+
+        <div class="card" data-animate="slide-up" data-delay="200">
+          <div class="card-icon">📊</div>
+          <h4 class="card-title">Insights Agent</h4>
+          <p class="card-description">
+            Converts data into actionable intelligence and next-best-action recommendations
+          </p>
+          <a href="insights-agent.html" class="card-link">Learn More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Agentic Marketing</h4>
+          <ul class="footer-links">
+            <li><a href="../agentic-marketing.html" class="footer-link">What is Agentic Marketing</a></li>
+            <li><a href="../agentic-marketing.html#comparison" class="footer-link">vs Automation & Copilots</a></li>
+            <li><a href="../agentic-marketing.html#how-it-works" class="footer-link">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>AI Agents</h4>
+          <ul class="footer-links">
+            <li><a href="shopping-agent.html" class="footer-link">Shopping Agent</a></li>
+            <li><a href="content-agent.html" class="footer-link">Content Agent</a></li>
+            <li><a href="segment-agent.html" class="footer-link">Segment Agent</a></li>
+            <li><a href="insights-agent.html" class="footer-link">Insights Agent</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="https://netcorecloud.com" class="footer-link" target="_blank">About Netcore</a></li>
+            <li><a href="request-demo.html" class="footer-link">Request Demo</a></li>
+            <li><a href="#" class="footer-link">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Netcore Cloud. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/animations.js" defer></script>
+</body>
+</html>
